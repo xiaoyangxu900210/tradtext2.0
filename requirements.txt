@@ -1,0 +1,8 @@
+aiohttp
+websockets
+pandas
+numpy
+streamlit
+streamlit-autorefresh
+yfinance
+pandas-ta
